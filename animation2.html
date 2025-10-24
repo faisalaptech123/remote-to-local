@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=alternate">
+    <title>Animation2</title>
+</head>
+   <STYle>
+    .box{
+      background-color: rgb(131, 9, 80);
+      width: 340px;
+      height: 450px;
+      animation: animation2 10s ease-in-out 1s infinite;
+      animation: animation3 3s ease-in-out 1s infinite alternate;
+    }
+    @keyframes animation2 {
+        from {
+            background-color: cadetblue;
+        }
+
+        to{
+            background-color: rgb(24, 92, 92);
+        }
+        }
+
+    @keyframes animation3 {
+        0%{
+            transform: rotate(100deg);
+            background-color: rgb(88, 48, 19);
+            width: 140px;
+            height: 200px;
+        }
+
+        20%{
+            transform: rotate(200deg);
+            background-color: rgb(87, 37, 37);
+            width: 100px;
+            height: 80px;
+        }
+
+        50% {
+            transform: rotate(220deg);
+            background-color: rgb(19, 88, 90);
+            width: 540px;
+            height: 450px;
+        }
+
+        80% {
+            transform: rotate(300deg);
+            background-color: rgb(19, 146, 146);
+            width: 40px;
+            height: 20px;
+        }
+
+        100% {
+            transform: rotate(310deg);
+            background-color: rgb(180, 65, 65);
+            width: 240px;
+            height: 250px;
+        }
+    }
+   </STYle>
+<body>
+    <div class="box"></div>
+</body>
+</html>
